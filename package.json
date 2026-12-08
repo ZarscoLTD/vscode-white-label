@@ -1,0 +1,87 @@
+{
+  "name": "white-label",
+  "displayName": "White Label - name your editor",
+  "description": "Give VS Code your own name and icon: window title, app launcher, status bar, and (with your admin password) the name inside the app. One click puts the original back.",
+  "version": "1.2.0",
+  "publisher": "zarsx",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "White Label",
+      "properties": {
+        "whiteLabel.name": {
+          "type": "string",
+          "default": "Zars Code",
+          "description": "The name of the editor (window title, launcher, status bar, About)."
+        },
+        "whiteLabel.icon": {
+          "type": "string",
+          "default": "",
+          "description": "A PNG for the app launcher (square, 256 px or more). Empty = the ZARSX icon."
+        },
+        "whiteLabel.statusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the name in the status bar."
+        },
+        "whiteLabel.launcher": {
+          "type": "boolean",
+          "default": true,
+          "description": "Use the name and icon for the app launcher / start menu entry."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "whiteLabel.about",
+        "title": "About this editor",
+        "category": "White Label"
+      },
+      {
+        "command": "whiteLabel.applyInApp",
+        "title": "Put the name inside the app (About, menus) - needs admin password and a restart",
+        "category": "White Label"
+      },
+      {
+        "command": "whiteLabel.restore",
+        "title": "Put the original VS Code name and icon back",
+        "category": "White Label"
+      },
+      {
+        "command": "whiteLabel.reapply",
+        "title": "Apply name and icon again",
+        "category": "White Label"
+      }
+    ]
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZarscoLTD/vscode-white-label"
+  },
+  "homepage": "https://github.com/ZarscoLTD/vscode-white-label#readme",
+  "bugs": {
+    "url": "https://github.com/ZarscoLTD/vscode-white-label/issues"
+  },
+  "keywords": [
+    "white label",
+    "rename",
+    "branding",
+    "editor name",
+    "icon"
+  ],
+  "galleryBanner": {
+    "color": "#0b1220",
+    "theme": "dark"
+  }
+}

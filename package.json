@@ -27,7 +27,7 @@
         "whiteLabel.icon": {
           "type": "string",
           "default": "",
-          "description": "A PNG for the app launcher (square, 256 px or more). Empty = the ZARSX icon."
+          "description": "A PNG for the app launcher (square, 256 px or more). Empty = the Zarsx icon."
         },
         "whiteLabel.statusBar": {
           "type": "boolean",

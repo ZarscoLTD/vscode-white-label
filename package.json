@@ -2,7 +2,7 @@
   "name": "white-label",
   "displayName": "White Label - name your editor",
   "description": "Give VS Code your own name and icon: window title, app launcher, status bar, and (with your admin password) the name inside the app. One click puts the original back.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "publisher": "zarsx",
   "icon": "icon.png",
   "engines": {

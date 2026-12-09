@@ -27,3 +27,23 @@ Marketplace / Open VSX: search "White Label - name your editor". From a file:
 
 ## Build
 `npx @vscode/vsce package` (offline fallback: `python3 build.py`).
+
+## Settings
+| Setting | What it does |
+|---|---|
+| `whiteLabel.name` | The name to show (for example "Zars Code") |
+| `whiteLabel.icon` | A PNG for the window and launcher icon (optional) |
+| `whiteLabel.launcher` | Use the name and icon for the app launcher / Start menu entry |
+| `whiteLabel.statusBar` | Show the name in the status bar |
+
+## Commands
+- **White Label: About this editor** - what is applied now.
+- **White Label: Put the name inside the app** - About and menus (admin password, then restart).
+- **White Label: Apply name and icon again** - after a VS Code update.
+- **White Label: Put the original VS Code name and icon back** - undo everything.
+
+## Requirements
+VS Code 1.80 or newer on Linux, Windows or macOS. Changing the name inside the app needs the computer's admin password.
+
+## Support
+https://insights.zarsx.in/contact. Made by Zars Company (ZARSCO).
